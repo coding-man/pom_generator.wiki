@@ -1,9 +1,5 @@
 __Welcome to the pom_generator wiki!
 
-1. java
-2. nodejs
-3. c++编程思想
-
 ```ruby
 require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
